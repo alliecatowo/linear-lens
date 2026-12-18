@@ -1,5 +1,9 @@
 # Linear Lens
 
+[![CI](https://github.com/alliecatowo/linear-lens/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/linear-lens/actions/workflows/ci.yml)
+[![Open VSX](https://img.shields.io/open-vsx/v/alliecatowo/linear-lens)](https://open-vsx.org/extension/alliecatowo/linear-lens)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 [Docs](https://alliecatowo.github.io/linear-lens/) · [Open VSX](https://open-vsx.org/extension/alliecatowo/linear-lens)
 
 Make Linear issue IDs like `ENG-123` clickable, hoverable, and useful inside VS Code and Cursor.
@@ -312,4 +316,4 @@ The parser (`src/parser.ts`) and shared types (`src/types.ts`) are intentionally
 
 ## License
 
-MIT.
+MIT. See [LICENSE](LICENSE).
